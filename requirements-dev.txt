@@ -1,0 +1,4 @@
+# Development dependencies (testing). Installs runtime deps too.
+-r requirements.txt
+
+pytest>=7.0

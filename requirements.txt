@@ -1,0 +1,8 @@
+# Runtime dependencies for Aperture.
+#
+# The CLI, web app (client), and local server only strictly need Pillow
+# (+ pillow-heif for HEIC). customtkinter is required only for the desktop GUI.
+
+Pillow>=10.0            # core image engine (resize/convert/watermark/EXIF)
+pillow-heif>=0.13       # HEIC/HEIF support, incl. iPhone photos renamed to .jpg
+customtkinter>=5.2      # desktop GUI only (image_tool.pyw)

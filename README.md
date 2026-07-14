@@ -1,5 +1,9 @@
 # Aperture — Batch Image Studio
 
+[![tests](https://github.com/chusonn/aperture/actions/workflows/tests.yml/badge.svg)](https://github.com/chusonn/aperture/actions/workflows/tests.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)
+
 A batch image-processing toolkit for bulk photo preparation: resize, convert,
 compress, bulk-rename, watermark, and strip metadata across a whole folder at
 once — built for property/real-estate and general web photo workflows.
@@ -50,8 +54,12 @@ before/after preview so you can see the result before committing.
 
 ## Quick start
 
+The **CLI**, **web app**, and **local server** are cross-platform (Windows,
+macOS, Linux). The desktop launchers (`*.bat`) and the double-click `.pyw` flow
+are Windows conveniences; on macOS/Linux run the same scripts with `python`.
+
 ```bash
-pip install pillow pillow-heif customtkinter
+pip install -r requirements.txt        # or: pip install pillow pillow-heif customtkinter
 ```
 
 ```bash
@@ -124,8 +132,11 @@ Real problems solved along the way — the interesting part:
 ## Testing
 
 ```bash
-python -m pytest tests/ -q      # or:  python tests/test_engine.py
+pip install -r requirements-dev.txt
+python -m pytest tests/ -q      # or, with no pytest:  python tests/test_engine.py
 ```
+
+Tests run in CI on Python 3.11–3.13 (see the badge above).
 
 The suite covers every resize mode, rename patterns, watermarking, EXIF
 stripping, and the HEIC-renamed-as-JPG decode path.
