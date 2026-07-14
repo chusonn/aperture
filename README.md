@@ -15,6 +15,16 @@ byte-for-byte identical results.
 <!-- Replace with your deployed URL once live -->
 **Live demo:** _client-side web app — deploy link goes here_
 
+### Demo
+
+▶️ **[Watch the ~19-second walkthrough](docs/aperture-demo.mp4)** — drop in a
+folder, choose size/format/quality, compare before & after, add a watermark, and
+save the whole folder, all in the browser.
+
+<!-- For an inline video player: open this README on GitHub, click the pencil
+     (edit), drag docs/aperture-demo.mp4 into the editor to get a
+     user-attachments URL, and paste it here on its own line. -->
+
 ![Aperture web app — dark theme](docs/screenshot-web.jpg)
 
 ---
