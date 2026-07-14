@@ -1,0 +1,34 @@
+# ---- Private / client data (never commit) ----
+A/
+new/
+*_processed/
+*_resized/
+*_contactsheet.jpg
+
+# ---- Runtime / user files ----
+presets.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# ---- OS / editor cruft ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# ---- Scratch ----
+*.tmp
+app_screenshot.png
+fix.png
+
+# ---- Private branding (add your own logo locally; not committed) ----
+Logo.jpg
+logo.jpg
+logo.png
